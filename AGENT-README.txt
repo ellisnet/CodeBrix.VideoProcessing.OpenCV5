@@ -1372,9 +1372,11 @@ Loading a network
                      Stream, EngineType engine = EngineType.Auto)
     static Net? Cv2.Dnn.ReadNetFromTensorflow(string model,
                      string? config = null, EngineType engine = ...)
-    static Net? Cv2.Dnn.ReadNetFromModelOptimizer(string xml, string bin)
     static Mat? Cv2.Dnn.ReadTensorFromONNX(string path)
     The same Read* factories are also static members of Net itself.
+    OpenVINO models load through Net only - there is no Cv2.Dnn twin:
+    static Net? Net.ReadNetFromModelOptimizer(string xml, string bin)
+    static Net? Net.ReadFromModelOptimizer(string xml, string bin)
 
 Blobs and post-processing
 -------------------------
